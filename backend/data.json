@@ -1,0 +1,41 @@
+{
+  "passwords": [
+    {
+      "site": "google",
+      "url": "www.google.com",
+      "username": "shreedhurga761@gmail.com",
+      "password": "dhurga2006",
+      "favorite": true,
+      "tags": [
+        "personal"
+      ],
+      "strength": "fair",
+      "id": "4",
+      "createdAt": "2026-08-10",
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "site": "ProxySite",
+      "url": "proxy.com",
+      "username": "proxy@me",
+      "password": "P@ssw0rd!",
+      "favorite": false,
+      "tags": [],
+      "id": "3",
+      "createdAt": "2026-08-10",
+      "updatedAt": "2026-08-10"
+    }
+  ],
+  "settings": {
+    "biometric": false,
+    "autoLock": "5 minutes",
+    "clearClipboard": true,
+    "notifications": true,
+    "analytics": false,
+    "defaultCategory": "Personal",
+    "profile": {
+      "name": "Dhurga",
+      "email": "dhurga@example.com"
+    }
+  }
+}

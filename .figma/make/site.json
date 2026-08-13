@@ -1,0 +1,10 @@
+{
+  "description": "Securely store and manage passwords with encrypted vaults, generate strong passwords, track security, and keep private notes for enhanced digital privacy.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
